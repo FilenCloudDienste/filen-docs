@@ -73,16 +73,16 @@ dates are RFC 3339 strings in UTC, and a date an item lacks is `null`:
 > 🠊 `-s, --summarize` Show only the total
 
 > `cat <FILES>...`  
-> Print the contents of files as the bytes they hold, one after the other (with --json: {"text": ...}, for UTF-8 text only)  
+> Print the contents of files as the bytes they hold, one after the other (with --json: `{"text": ...}`, for UTF-8 text only)  
 > 🠊 `<FILES>...` Files to print, or globs such as '*.txt' (quoted)
 
 > `head [OPTIONS] <FILE>`  
-> Print the first lines of a file as the bytes they hold (with --json: {"text": ...})  
+> Print the first lines of a file as the bytes they hold (with --json: `{"text": ...}`)  
 > 🠊 `<FILE>` File to print  
 > 🠊 `-n, --lines <LINES>` Number of lines to print [default: 10]
 
 > `tail [OPTIONS] <FILE>`  
-> Print the last lines of a file as the bytes they hold (with --json: {"text": ...})  
+> Print the last lines of a file as the bytes they hold (with --json: `{"text": ...}`)  
 > 🠊 `<FILE>` File to print  
 > 🠊 `-n, --lines <LINES>` Number of lines to print [default: 10]
 
